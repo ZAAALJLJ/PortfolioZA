@@ -1,31 +1,28 @@
-# Zyrach Agres, Portfolio
+# Zyrach Agres — Personal Portfolio
 
-React + Vite.
+A personal portfolio website showcasing my projects, technical skills, experience, and achievements as a Computer Science graduate and aspiring developer.
+
+Built with **React**, **Vite**, and **CSS**, the website features a clean, interactive, and responsive design with subtle animations and engaging visual elements.
+
+### Built With
+- React
+- JavaScript
+- CSS
+- Vite
+
+### Running Locally
 
 ```bash
 npm install
-npm run dev      # http://localhost:5173
-npm run build    # production build in dist/
+npm run dev
 ```
 
-## Adding your content
+### Production Build
 
-- **Photo:** `public/images/zyrach.jpg` (already in place; replace the file to change it).
-- **Project screenshots:** one image per project, saved as
-  `public/images/projects/clashcards.png`, `codease.png`, `chavatar.png`.
-  Until a file exists, a placeholder frame is shown.
-- **Text, links, skills, projects:** all in `src/data.js`.
-- **Colors:** CSS variables at the top of `src/index.css`
-  (`--cream #F4F1EA`, `--ink #14151A`, `--accent #2F4BFF`, `--light #9AA8FF`).
-
-## Structure
-
+```bash
+npm run build
 ```
-src/
-  App.jsx               page layout + shared state (selected project / experience row)
-  data.js               all content
-  index.css             all styles (responsive at 760 / 520 / 380px)
-  hooks/useScrollTicker.js   scroll-reactive marquee
-  components/           Nav, Hero, Ticker, Achievements, About, Projects,
-                        Experience, Highlights, Skills, Contact
-```
+
+---
+
+Designed and developed by **Zyrach Agres**.
