@@ -31,7 +31,13 @@ export const PROJECTS = [
   {
     num: '01', slug: 'clashcards', name: 'ClashCards', title: 'ClashCards',
     role: 'Full-stack', roleFull: 'Full-stack Developer',
-    image: '/images/clashcards-preview.jpg',
+    images: [
+      ['/images/clashcard-login.png', 'Log in screen'],
+      ['/images/clashcard-library.png', 'Study set library'],
+      ['/images/clashcard-studyset.png', 'Flashcard study set'],
+    ],
+    ratio: '1500 / 635',
+    live: 'https://clash-cards-beta.vercel.app/6b24dce3a4ca5b8881f73d99',
     desc: 'A real-time multiplayer flashcard battle platform that turns traditional studying into a competitive game. Players join synchronized matches with live communication between them.',
     tags: ['React', 'FastAPI', 'WebSockets', 'MongoDB'],
   },
